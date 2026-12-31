@@ -1,0 +1,11 @@
+{
+  "broker": "Orchard Risk",
+  "from": "quotes@orchardrisk.example",
+  "receivedAt": "2027-01-04T11:25:00Z",
+  "subject": "Kessler Machine Shop, please quote",
+  "body": "Hello,\n\nPlease quote for Kessler Machine Shop. Two locations in Pennsylvania, one small claim.\n\nOrchard Risk",
+  "attachments": [
+    "application.pdf",
+    "locations.xlsx"
+  ]
+}

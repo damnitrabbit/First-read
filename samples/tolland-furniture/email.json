@@ -1,0 +1,13 @@
+{
+  "broker": "Pike and Lowe",
+  "from": "newbusiness@pikelowe.example",
+  "receivedAt": "2027-01-04T10:02:00Z",
+  "subject": "New business: Tolland Furniture",
+  "body": "Morning,\n\nNew business for you. Tolland make and store furniture at two sites in Indiana. Documents attached.\n\nPike and Lowe",
+  "attachments": [
+    "application.pdf",
+    "locations.xlsx",
+    "claims-history-scan.pdf",
+    "covering-note.pdf"
+  ]
+}

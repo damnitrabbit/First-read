@@ -1,0 +1,33 @@
+{
+  "name": "first-read",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "samples": "python3 scripts/make_samples.py",
+    "read": "tsx scripts/read.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "exceljs": "^4.4.0",
+    "unpdf": "^3.1.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.18",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "exceljs": {
+      "uuid": "^11.1.1",
+      "unzipper": ">0.12.4"
+    }
+  }
+}

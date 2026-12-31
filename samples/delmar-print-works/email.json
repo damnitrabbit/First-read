@@ -1,0 +1,13 @@
+{
+  "broker": "Halden Brokerage",
+  "from": "submissions@halden.example",
+  "receivedAt": "2027-01-04T09:14:00Z",
+  "subject": "New submission: Delmar Print Works",
+  "body": "Hi team,\n\nPlease find attached a new submission for Delmar Print Works. Looking for property and GL.\n\nThanks,\nHalden Brokerage",
+  "attachments": [
+    "application.pdf",
+    "locations.xlsx",
+    "claims-history.pdf",
+    "covering-note.pdf"
+  ]
+}
